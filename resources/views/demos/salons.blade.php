@@ -8,5 +8,5 @@
     <p>This page will show a full salon appointment booking and AI assistant system.</p>
 
     <a href="{{ url('/') }}" style="color:#f8d878;">← Back to Krysalis</a>
-</body>
+</body>     
 </html>
